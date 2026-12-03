@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** KIRAN KUMAR V | | **Reg. No.:** 26018171 | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** 3-12-2026 | | **Batch / Section:** B.E Cse | |
 
 ---
 
@@ -61,13 +61,14 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 
 ### A. Line regulation
 
-*[ Insert the line regulation circuit diagram here ]*
+<img width="1600" height="875" alt="WhatsApp Image 2026-12-03 at 6 11 50 PM" src="https://github.com/user-attachments/assets/73a3e506-1d30-4b3f-81ed-51ba24a188ab" />
+
 
 **Figure 1:** Zener voltage regulator – line regulation
 
 ### B. Load regulation
 
-*[ Insert the load regulation circuit diagram here ]*
+<img width="1600" height="644" alt="WhatsApp Image 2026-12-03 at 6 11 50 PM (2)" src="https://github.com/user-attachments/assets/398cf71b-7a67-477f-b861-5411fd7749c8" />
 
 **Figure 2:** Zener voltage regulator – load regulation
 
@@ -91,29 +92,13 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ### A. Line regulation (RL = ________ Ω, constant)
 
-| S. No. | Input voltage Vin (V) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+<img width="1600" height="1160" alt="WhatsApp Image 2026-12-03 at 6 21 08 PM" src="https://github.com/user-attachments/assets/03e27925-1eae-4206-bded-9ad64332b015" />
+
 
 ### B. Load regulation (Vin = ________ V, constant; VNL = ________ V)
 
-| S. No. | Load resistance RL (Ω) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+<img width="1600" height="972" alt="WhatsApp Image 2026-12-03 at 6 21 08 PM (1)" src="https://github.com/user-attachments/assets/15335041-849e-4e72-9fd4-7a3ade233ae3" />
+
 
 ## FORMULAE
 
@@ -127,13 +112,14 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ### A. Line regulation (Vin vs Vo)
 
-*[ Paste / draw the line regulation graph here ]*
+<img width="1600" height="630" alt="WhatsApp Image 2026-12-03 at 6 11 50 PM (1)" src="https://github.com/user-attachments/assets/6e7b90fa-466c-457b-bb13-960afb67f49d" />
+
 
 **Figure 5:** Line regulation characteristics
 
 ### B. Load regulation (RL vs Vo)
 
-*[ Paste / draw the load regulation graph here ]*
+<img width="1600" height="696" alt="WhatsApp Image 2026-12-03 at 6 11 50 PM (3)" src="https://github.com/user-attachments/assets/285c2513-7c77-4fba-8e01-1f23a70ffd15" />
 
 **Figure 6:** Load regulation characteristics
 
